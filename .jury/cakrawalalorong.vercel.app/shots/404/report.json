@@ -1,13 +1,13 @@
 {
-  "url": "https://cakrawalalorong.vercel.app/__shoot-missing-page-1796541006502",
+  "url": "https://cakrawalalorong.vercel.app/__shoot-missing-page-1796541884511",
   "errors": [],
   "failed": [],
   "desktop": {
-    "loadMs": 903,
+    "loadMs": 921,
     "loaderMs": null,
-    "settledMs": 3617,
+    "settledMs": 3525,
     "vitals": {
-      "lcpMs": 872,
+      "lcpMs": 928,
       "lcpElement": "p.text-sm",
       "cls": 0.001
     },
@@ -19,11 +19,11 @@
     ],
     "smallTargets": [],
     "glHidden": [],
-    "title": "Cakrawala: Pawang Lorong | Tactical Dark Fantasy Nusantara RPG",
+    "title": "404: Lorong Tidak Dikenal | Cakrawala: Pawang Lorong",
     "glOn": false,
     "scrollFps": {
-      "fps": 61,
-      "worstFrameMs": 18
+      "fps": 30,
+      "worstFrameMs": 34
     },
     "nav": {
       "href": "/",
@@ -35,11 +35,11 @@
   },
   "mobile": {
     "throttled": true,
-    "loadMs": 3701,
+    "loadMs": 3078,
     "loaderMs": null,
-    "settledMs": 6871,
+    "settledMs": 6401,
     "vitals": {
-      "lcpMs": 1652,
+      "lcpMs": 1648,
       "lcpElement": "p.text-sm",
       "cls": 0
     },
@@ -51,11 +51,11 @@
     ],
     "smallTargets": [],
     "glHidden": [],
-    "title": "Cakrawala: Pawang Lorong | Tactical Dark Fantasy Nusantara RPG",
+    "title": "404: Lorong Tidak Dikenal | Cakrawala: Pawang Lorong",
     "glOn": false,
     "scrollFps": {
-      "fps": 61,
-      "worstFrameMs": 19
+      "fps": 30,
+      "worstFrameMs": 36
     }
   },
   "files": [
@@ -74,8 +74,11 @@
     "C:\\Users\\lenovo\\.gemini\\antigravity-ide\\DnD Nusantara\\.jury\\cakrawalalorong.vercel.app\\shots\\404\\d-92-back.png",
     "C:\\Users\\lenovo\\.gemini\\antigravity-ide\\DnD Nusantara\\.jury\\cakrawalalorong.vercel.app\\shots\\404\\k-01-focus.png",
     "C:\\Users\\lenovo\\.gemini\\antigravity-ide\\DnD Nusantara\\.jury\\cakrawalalorong.vercel.app\\shots\\404\\k-02-focus.png",
+    "C:\\Users\\lenovo\\.gemini\\antigravity-ide\\DnD Nusantara\\.jury\\cakrawalalorong.vercel.app\\shots\\404\\k-03-focus.png",
     "C:\\Users\\lenovo\\.gemini\\antigravity-ide\\DnD Nusantara\\.jury\\cakrawalalorong.vercel.app\\shots\\404\\h-01-rest.png",
     "C:\\Users\\lenovo\\.gemini\\antigravity-ide\\DnD Nusantara\\.jury\\cakrawalalorong.vercel.app\\shots\\404\\h-01-hover.png",
+    "C:\\Users\\lenovo\\.gemini\\antigravity-ide\\DnD Nusantara\\.jury\\cakrawalalorong.vercel.app\\shots\\404\\h-02-rest.png",
+    "C:\\Users\\lenovo\\.gemini\\antigravity-ide\\DnD Nusantara\\.jury\\cakrawalalorong.vercel.app\\shots\\404\\h-02-hover.png",
     "C:\\Users\\lenovo\\.gemini\\antigravity-ide\\DnD Nusantara\\.jury\\cakrawalalorong.vercel.app\\shots\\404\\m-01-hero.png",
     "C:\\Users\\lenovo\\.gemini\\antigravity-ide\\DnD Nusantara\\.jury\\cakrawalalorong.vercel.app\\shots\\404\\m-02-scroll.png",
     "C:\\Users\\lenovo\\.gemini\\antigravity-ide\\DnD Nusantara\\.jury\\cakrawalalorong.vercel.app\\shots\\404\\m-03-scroll.png",
@@ -95,6 +98,7 @@
     "stops": [
       "a \"Lewati ke konten utama\"",
       "a \"Kembali ke Padepokan\"",
+      "a \"Buka Jurnal Kompendium\"",
       "(body: focus left the page)"
     ],
     "skipLinkFirst": false,
@@ -116,6 +120,18 @@
           "textDecorationColor",
           "transform"
         ]
+      },
+      {
+        "shot": "h-02",
+        "label": "a \"Buka Jurnal Kompendium\"",
+        "interactive": true,
+        "primary": true,
+        "react": "moves",
+        "changed": [
+          "backgroundColor",
+          "borderColor",
+          "transform"
+        ]
       }
     ],
     "noHoverChange": [],
@@ -130,6 +146,6 @@
   "a11y": {
     "violations": [],
     "serious": 0,
-    "contrastNeedsReview": 4
+    "contrastNeedsReview": 5
   }
 }

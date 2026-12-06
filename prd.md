@@ -107,7 +107,7 @@ Semua tabel memakai penamaan bersih (`camelCase` di Drizzle / `snake_case` di Po
 ================================================================================
 ZONA BAWAH: MASTER CONTEXT & LOGIKA SISTEM TERKINI (LIVING CONTEXT)
 ================================================================================
-- **Status Arsitektur Aktif:** Kode aplikasi selesai dibangun & lolos `npm run build` (Next.js 16.5 App Router + TypeScript + Tailwind v4 + GSAP + Drizzle ORM + Neon PostgreSQL `aws-ap-southeast-1` Singapore). Siap cek ketersediaan domain/repo & deploy GitHub/Vercel.
+- **Status Arsitektur Aktif:** LIVE di Produksi — `https://cakrawalalorong.vercel.app` (Vercel) + Repository GitHub Publik `https://github.com/infoguruwebid/cakrawalalorong` + Neon PostgreSQL `cakrawala-pawang-lorong-db` (`aws-ap-southeast-1` Singapore). Lolos `eslint` (0 errors), `next build`, `/api/health` (`200 OK`), dan diaudit `/jury` Pass 3 (Critic 6.7 / Jury Estimate ~7.8).
 - **Skema Database Terkini (Live di Neon `cakrawala-pawang-lorong-db`):** `players`, `sessions`, `save_slots`, `hall_of_pawang`, `player_settings` telah di-push via `drizzle-kit push --force`.
 - **Logika Bisnis & Formula Inti:**
   - *Waskita Tier:* `>= 70%` (Waskita Tinggi: +8% akurasi & peluang kritikal 35%), `35–69%` (Stabil), `< 35%` (Kritis: -16% akurasi, memicu urgensi *Tapa Brata* & *Buka Lorong*).
@@ -115,3 +115,4 @@ ZONA BAWAH: MASTER CONTEXT & LOGIKA SISTEM TERKINI (LIVING CONTEXT)
   - *ID Sekuensial:* `PWG-YYYYMM-XXX`, `RAID-YYYYMM-XXX`, `HALL-YYYYMM-XXX`.
 - **Log Pembaruan Resmi:**
   - `v1.0` — Implementasi penuh Splash Screen, Login Gate (Email/Password Neon + Guest Mode), Main Menu, Padepokan Hub (Ki Wira Tempa/Rajah & Pramoedya Intel), Peta Taktis Geger Pratala (7 Node + Nyai Sumi Shop), Turn-Based Combat Arena (Waskita, Keris, Silat, Rajah Lorong, Tapa Brata, Buka Lorong, Status Effects), Kompendium & Hall of Pawang (backend search/filter/pagination + client cache), Settings Audio/Visual/Gameplay, Pause Menu, Victory/Defeat Summary, dan Web Audio API Procedural Nusantara Soundscape.
+  - `v1.1` — Optimasi `/awwwards` & `/jury`: tambah rute publik `/kompendium`, panggung hero terbuka, optimasi PNG transparan, dan scorecard resmi di `.jury/cakrawalalorong.vercel.app/scorecard.md`.

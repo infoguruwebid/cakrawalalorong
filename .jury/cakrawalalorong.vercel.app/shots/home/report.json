@@ -3,19 +3,19 @@
   "errors": [],
   "failed": [],
   "desktop": {
-    "loadMs": 2145,
-    "loaderMs": 3516,
-    "settledMs": 5878,
+    "loadMs": 3127,
+    "loaderMs": 4050,
+    "settledMs": null,
     "vitals": {
-      "lcpMs": 2480,
-      "lcpElement": "img.relative",
+      "lcpMs": 3408,
+      "lcpElement": "img.absolute",
       "cls": 0
     },
     "height": 900,
     "overflowX": false,
     "offenders": [],
     "h1": [
-      "Cakrawala: Pawang Lorong"
+      "Cakrawala:\nPawang Lorong"
     ],
     "smallTargets": [],
     "glHidden": [],
@@ -23,34 +23,39 @@
     "glOn": false,
     "scrollFps": {
       "fps": 60,
-      "worstFrameMs": 19
+      "worstFrameMs": 18
+    },
+    "nav": {
+      "href": "/kompendium",
+      "scrollYAfter": 0,
+      "title": "Kompendium & Bestiary Geger Pratala | Cakrawala: Pawang Lorong"
     },
     "idleMotion": true,
     "idleAt": "top"
   },
   "mobile": {
     "throttled": true,
-    "loadMs": 5284,
-    "loaderMs": 10686,
+    "loadMs": 5118,
+    "loaderMs": 6969,
     "settledMs": null,
     "vitals": {
-      "lcpMs": 3260,
-      "lcpElement": "img.relative",
+      "lcpMs": 5116,
+      "lcpElement": "img.absolute",
       "cls": 0
     },
-    "height": 1356,
+    "height": 1374,
     "overflowX": false,
     "offenders": [],
     "h1": [
-      "Cakrawala: Pawang Lorong"
+      "Cakrawala:\nPawang Lorong"
     ],
     "smallTargets": [],
     "glHidden": [],
     "title": "Cakrawala: Pawang Lorong | Tactical Dark Fantasy Nusantara RPG",
     "glOn": false,
     "scrollFps": {
-      "fps": 55,
-      "worstFrameMs": 34
+      "fps": 30,
+      "worstFrameMs": 67
     }
   },
   "files": [
@@ -62,6 +67,11 @@
     "C:\\Users\\lenovo\\.gemini\\antigravity-ide\\DnD Nusantara\\.jury\\cakrawalalorong.vercel.app\\shots\\home\\d-05-scroll.png",
     "C:\\Users\\lenovo\\.gemini\\antigravity-ide\\DnD Nusantara\\.jury\\cakrawalalorong.vercel.app\\shots\\home\\d-06-scroll.png",
     "C:\\Users\\lenovo\\.gemini\\antigravity-ide\\DnD Nusantara\\.jury\\cakrawalalorong.vercel.app\\shots\\home\\d-07-scroll.png",
+    "C:\\Users\\lenovo\\.gemini\\antigravity-ide\\DnD Nusantara\\.jury\\cakrawalalorong.vercel.app\\shots\\home\\d-90-transition-a.png",
+    "C:\\Users\\lenovo\\.gemini\\antigravity-ide\\DnD Nusantara\\.jury\\cakrawalalorong.vercel.app\\shots\\home\\d-90-transition-b.png",
+    "C:\\Users\\lenovo\\.gemini\\antigravity-ide\\DnD Nusantara\\.jury\\cakrawalalorong.vercel.app\\shots\\home\\d-90-transition-c.png",
+    "C:\\Users\\lenovo\\.gemini\\antigravity-ide\\DnD Nusantara\\.jury\\cakrawalalorong.vercel.app\\shots\\home\\d-91-after-nav.png",
+    "C:\\Users\\lenovo\\.gemini\\antigravity-ide\\DnD Nusantara\\.jury\\cakrawalalorong.vercel.app\\shots\\home\\d-92-back.png",
     "C:\\Users\\lenovo\\.gemini\\antigravity-ide\\DnD Nusantara\\.jury\\cakrawalalorong.vercel.app\\shots\\home\\k-01-focus.png",
     "C:\\Users\\lenovo\\.gemini\\antigravity-ide\\DnD Nusantara\\.jury\\cakrawalalorong.vercel.app\\shots\\home\\k-02-focus.png",
     "C:\\Users\\lenovo\\.gemini\\antigravity-ide\\DnD Nusantara\\.jury\\cakrawalalorong.vercel.app\\shots\\home\\k-03-focus.png",
@@ -78,6 +88,8 @@
     "C:\\Users\\lenovo\\.gemini\\antigravity-ide\\DnD Nusantara\\.jury\\cakrawalalorong.vercel.app\\shots\\home\\h-05-hover.png",
     "C:\\Users\\lenovo\\.gemini\\antigravity-ide\\DnD Nusantara\\.jury\\cakrawalalorong.vercel.app\\shots\\home\\h-06-rest.png",
     "C:\\Users\\lenovo\\.gemini\\antigravity-ide\\DnD Nusantara\\.jury\\cakrawalalorong.vercel.app\\shots\\home\\h-06-hover.png",
+    "C:\\Users\\lenovo\\.gemini\\antigravity-ide\\DnD Nusantara\\.jury\\cakrawalalorong.vercel.app\\shots\\home\\h-07-rest.png",
+    "C:\\Users\\lenovo\\.gemini\\antigravity-ide\\DnD Nusantara\\.jury\\cakrawalalorong.vercel.app\\shots\\home\\h-07-hover.png",
     "C:\\Users\\lenovo\\.gemini\\antigravity-ide\\DnD Nusantara\\.jury\\cakrawalalorong.vercel.app\\shots\\home\\m-01-hero.png",
     "C:\\Users\\lenovo\\.gemini\\antigravity-ide\\DnD Nusantara\\.jury\\cakrawalalorong.vercel.app\\shots\\home\\m-02-scroll.png",
     "C:\\Users\\lenovo\\.gemini\\antigravity-ide\\DnD Nusantara\\.jury\\cakrawalalorong.vercel.app\\shots\\home\\m-03-scroll.png",
@@ -88,7 +100,6 @@
     "C:\\Users\\lenovo\\.gemini\\antigravity-ide\\DnD Nusantara\\.jury\\cakrawalalorong.vercel.app\\shots\\home\\r-02-mid.png"
   ],
   "notes": [
-    "--nav: no link to another page could be clicked (tried none found)",
     "desktop FPS runs headless on a software GPU: treat it as a floor, not a measurement of real hardware",
     "mobile runs at 4x CPU slowdown on slow 4G: mobile.vitals and mobile.scrollFps are the numbers that count",
     "loadMs: ms from navigation to the load event, null if it had not fired after 30 s (desktop) or 60 s (phone); a heavy page takes long, while visitors see content at vitals.lcpMs. loaderMs: ms until the #loader ended, null when the page has none",
@@ -97,14 +108,15 @@
   "keyboard": {
     "stops": [
       "a \"Lewati ke konten utama\"",
+      "a \"Kompendium & Bestiary\"",
       "button \"Masuk Akun\"",
-      "button \"Daftar Pawang Baru\"",
-      "input \"INPUT\"",
+      "button \"Daftar Pawang\"",
+      "input \"Alamat Email\"",
       "button \"Lupa Sandi?\"",
-      "input \"INPUT\"",
+      "input \"Kata Sandi\"",
       "button \"Lihat\"",
       "button \"MASUK & MUAT CLOUD SAVE\"",
-      "button \"Main Sebagai Tamu (Guest / Local Mode) I\"",
+      "button \"Main Sebagai Tamu MODE LOKAL\"",
       "(body: focus left the page)"
     ],
     "skipLinkFirst": false,
@@ -121,17 +133,17 @@
         "primary": true,
         "react": "moves",
         "changed": [
-          "translate"
+          "transform"
         ]
       },
       {
         "shot": "h-02",
-        "label": "button \"Daftar Pawang Baru\"",
+        "label": "button \"Daftar Pawang\"",
         "interactive": true,
         "primary": true,
         "react": "moves",
         "changed": [
-          "translate"
+          "transform"
         ]
       },
       {
@@ -169,13 +181,21 @@
       },
       {
         "shot": "h-06",
-        "label": "button \"Main Sebagai Tamu (Guest / Local Mode) I\"",
+        "label": "button \"Main Sebagai Tamu MODE LOKAL\"",
         "interactive": true,
         "primary": true,
         "react": "moves",
         "changed": [
-          "backgroundColor",
-          "borderColor",
+          "transform"
+        ]
+      },
+      {
+        "shot": "h-07",
+        "label": "a \"Kompendium & Bestiary\"",
+        "interactive": true,
+        "primary": true,
+        "react": "moves",
+        "changed": [
           "transform"
         ]
       }
@@ -192,6 +212,6 @@
   "a11y": {
     "violations": [],
     "serious": 0,
-    "contrastNeedsReview": 14
+    "contrastNeedsReview": 11
   }
 }
