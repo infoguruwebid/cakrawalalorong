@@ -3,11 +3,11 @@
   "errors": [],
   "failed": [],
   "desktop": {
-    "loadMs": 1183,
-    "loaderMs": null,
-    "settledMs": 5809,
+    "loadMs": 2145,
+    "loaderMs": 3516,
+    "settledMs": 5878,
     "vitals": {
-      "lcpMs": 5456,
+      "lcpMs": 2480,
       "lcpElement": "img.relative",
       "cls": 0
     },
@@ -17,43 +17,39 @@
     "h1": [
       "Cakrawala: Pawang Lorong"
     ],
-    "smallTargets": [
-      "Lupa Sandi? 66x16"
-    ],
+    "smallTargets": [],
     "glHidden": [],
-    "title": "Cakrawala: Pawang Lorong — Tactical Dark Fantasy Nusantara RPG",
+    "title": "Cakrawala: Pawang Lorong | Tactical Dark Fantasy Nusantara RPG",
     "glOn": false,
     "scrollFps": {
       "fps": 60,
-      "worstFrameMs": 18
+      "worstFrameMs": 19
     },
-    "idleMotion": false,
-    "idleAt": null
+    "idleMotion": true,
+    "idleAt": "top"
   },
   "mobile": {
     "throttled": true,
-    "loadMs": 4609,
-    "loaderMs": null,
+    "loadMs": 5284,
+    "loaderMs": 10686,
     "settledMs": null,
     "vitals": {
-      "lcpMs": 14068,
+      "lcpMs": 3260,
       "lcpElement": "img.relative",
-      "cls": 0.002
+      "cls": 0
     },
-    "height": 1026,
+    "height": 1356,
     "overflowX": false,
     "offenders": [],
     "h1": [
       "Cakrawala: Pawang Lorong"
     ],
-    "smallTargets": [
-      "Lupa Sandi? 66x16"
-    ],
+    "smallTargets": [],
     "glHidden": [],
-    "title": "Cakrawala: Pawang Lorong — Tactical Dark Fantasy Nusantara RPG",
+    "title": "Cakrawala: Pawang Lorong | Tactical Dark Fantasy Nusantara RPG",
     "glOn": false,
     "scrollFps": {
-      "fps": 59,
+      "fps": 55,
       "worstFrameMs": 34
     }
   },
@@ -123,25 +119,29 @@
         "label": "button \"Masuk Akun\"",
         "interactive": true,
         "primary": true,
-        "react": "none",
-        "changed": []
+        "react": "moves",
+        "changed": [
+          "translate"
+        ]
       },
       {
         "shot": "h-02",
         "label": "button \"Daftar Pawang Baru\"",
         "interactive": true,
         "primary": true,
-        "react": "pixels",
-        "changed": []
+        "react": "moves",
+        "changed": [
+          "translate"
+        ]
       },
       {
         "shot": "h-03",
         "label": "button \"Lupa Sandi?\"",
         "interactive": true,
         "primary": true,
-        "react": "color",
+        "react": "moves",
         "changed": [
-          "textDecorationLine"
+          "transform"
         ]
       },
       {
@@ -149,11 +149,9 @@
         "label": "button \"Lihat\"",
         "interactive": true,
         "primary": true,
-        "react": "color",
+        "react": "moves",
         "changed": [
-          "color",
-          "borderColor",
-          "textDecorationColor"
+          "transform"
         ]
       },
       {
@@ -176,17 +174,14 @@
         "primary": true,
         "react": "moves",
         "changed": [
+          "backgroundColor",
+          "borderColor",
           "transform"
         ]
       }
     ],
-    "noHoverChange": [
-      "h-01 button \"Masuk Akun\""
-    ],
-    "colorOnly": [
-      "h-03 button \"Lupa Sandi?\"",
-      "h-04 button \"Lihat\""
-    ],
+    "noHoverChange": [],
+    "colorOnly": [],
     "covered": [],
     "cursorFollower": false
   },
@@ -197,6 +192,6 @@
   "a11y": {
     "violations": [],
     "serious": 0,
-    "contrastNeedsReview": 13
+    "contrastNeedsReview": 14
   }
 }

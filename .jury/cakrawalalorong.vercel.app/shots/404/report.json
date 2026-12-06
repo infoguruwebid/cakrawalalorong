@@ -1,17 +1,15 @@
 {
-  "url": "https://cakrawalalorong.vercel.app/__shoot-missing-page-1796540204714",
+  "url": "https://cakrawalalorong.vercel.app/__shoot-missing-page-1796541006502",
   "errors": [],
-  "failed": [
-    "[desktop] https://cakrawalalorong.vercel.app/assets/characters/raka-combat.png net::ERR_ABORTED"
-  ],
+  "failed": [],
   "desktop": {
-    "loadMs": 809,
+    "loadMs": 903,
     "loaderMs": null,
-    "settledMs": 3198,
+    "settledMs": 3617,
     "vitals": {
-      "lcpMs": 748,
+      "lcpMs": 872,
       "lcpElement": "p.text-sm",
-      "cls": 0
+      "cls": 0.001
     },
     "height": 900,
     "overflowX": false,
@@ -21,7 +19,7 @@
     ],
     "smallTargets": [],
     "glHidden": [],
-    "title": "Cakrawala: Pawang Lorong — Tactical Dark Fantasy Nusantara RPG",
+    "title": "Cakrawala: Pawang Lorong | Tactical Dark Fantasy Nusantara RPG",
     "glOn": false,
     "scrollFps": {
       "fps": 61,
@@ -30,20 +28,20 @@
     "nav": {
       "href": "/",
       "scrollYAfter": 0,
-      "title": "Cakrawala: Pawang Lorong — Tactical Dark Fantasy Nusantara RPG"
+      "title": "Cakrawala: Pawang Lorong | Tactical Dark Fantasy Nusantara RPG"
     },
     "idleMotion": false,
     "idleAt": null
   },
   "mobile": {
     "throttled": true,
-    "loadMs": 2201,
+    "loadMs": 3701,
     "loaderMs": null,
-    "settledMs": 4552,
+    "settledMs": 6871,
     "vitals": {
-      "lcpMs": 1540,
+      "lcpMs": 1652,
       "lcpElement": "p.text-sm",
-      "cls": 0.001
+      "cls": 0
     },
     "height": 844,
     "overflowX": false,
@@ -53,11 +51,11 @@
     ],
     "smallTargets": [],
     "glHidden": [],
-    "title": "Cakrawala: Pawang Lorong — Tactical Dark Fantasy Nusantara RPG",
+    "title": "Cakrawala: Pawang Lorong | Tactical Dark Fantasy Nusantara RPG",
     "glOn": false,
     "scrollFps": {
       "fps": 61,
-      "worstFrameMs": 18
+      "worstFrameMs": 19
     }
   },
   "files": [

@@ -44,7 +44,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       suppressHydrationWarning
     >
       <body className="antialiased selection:bg-[#38E5D4] selection:text-[#0A0D0C]">
-        <a className="skip-link" href="#main">
+        <a className="skip-link" href="#main" aria-label="Skip to #main content">
           Lewati ke konten utama
         </a>
         <main id="main" tabIndex={-1} className="outline-none">
