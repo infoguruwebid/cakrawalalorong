@@ -27,10 +27,7 @@ export function RaidSummary({
   const isVictory = mode === "victory";
 
   return (
-    <section
-      id="main"
-      className="relative z-10 min-h-dvh flex items-center justify-center px-4 py-12"
-    >
+    <section className="relative z-10 min-h-dvh flex items-center justify-center px-4 py-12">
       <div className="stone-panel max-w-2xl w-full p-6 sm:p-10 space-y-6 text-center">
         <div
           className={`mx-auto w-16 h-16 flex items-center justify-center border ${

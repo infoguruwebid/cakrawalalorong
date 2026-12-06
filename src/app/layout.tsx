@@ -5,7 +5,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL("https://cakrawalalorong.vercel.app"),
   title: {
-    default: "Cakrawala: Pawang Lorong — Tactical Dark Fantasy Nusantara RPG",
+    default: "Cakrawala: Pawang Lorong | Tactical Dark Fantasy Nusantara RPG",
     template: "%s | Cakrawala: Pawang Lorong",
   },
   description:
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     siteName: "Cakrawala: Pawang Lorong",
     title: "Cakrawala: Pawang Lorong",
     description:
-      "Turn-Based Tactical Solo Raid RPG Dark Fantasy Nusantara — Chapter 1: Ambang Candi Karangasem.",
+      "Turn-Based Tactical Solo Raid RPG Dark Fantasy Nusantara, Chapter 1: Ambang Candi Karangasem.",
     images: ["/assets/maps/map-geger-pratala.jpg"],
   },
   twitter: {
@@ -47,7 +47,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <a className="skip-link" href="#main">
           Lewati ke konten utama
         </a>
-        {children}
+        <main id="main" tabIndex={-1} className="outline-none">
+          {children}
+        </main>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{

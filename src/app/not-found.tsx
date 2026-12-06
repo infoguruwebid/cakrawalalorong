@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function NotFound() {
   return (
-    <main id="main" className="min-h-dvh flex items-center justify-center px-6 py-16 relative overflow-hidden">
+    <div className="min-h-dvh flex items-center justify-center px-6 py-16 relative overflow-hidden">
       <div className="stone-panel max-w-lg w-full p-8 text-center space-y-6 rounded">
         <div className="mx-auto w-16 h-16 flex items-center justify-center border border-[#38E5D4]/40 bg-[#0A0D0C]">
           <svg viewBox="0 0 48 48" className="w-9 h-9 text-[#38E5D4]" fill="none" stroke="currentColor" strokeWidth="1.8">
@@ -11,7 +11,7 @@ export default function NotFound() {
           </svg>
         </div>
         <div className="space-y-2">
-          <p className="font-mono-tab text-xs tracking-widest uppercase text-[#9CA397]">404 — Retakan Dimensi</p>
+          <p className="font-mono-tab text-xs tracking-widest uppercase text-[#9CA397]">404 · Retakan Dimensi</p>
           <h1 className="font-display text-3xl sm:text-4xl tracking-tight text-[#EAE6DC]">
             Lorong Tidak Dikenal
           </h1>
@@ -25,6 +25,6 @@ export default function NotFound() {
           </Link>
         </div>
       </div>
-    </main>
+    </div>
   );
 }

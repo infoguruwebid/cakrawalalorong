@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useState } from "react";
 import type { PlayerProfile, PlayerSettings } from "@/game/types";
 import { RajahSigilIcon } from "./NusantaraIcons";
@@ -59,10 +60,7 @@ export function LoginGate({ onSuccess }: Props) {
   };
 
   return (
-    <section
-      id="main"
-      className="relative z-10 min-h-dvh flex items-center justify-center px-4 py-10 sm:px-6"
-    >
+    <section className="relative z-10 min-h-dvh flex flex-col items-center justify-center px-4 py-8 sm:px-6 gap-6">
       <div className="w-full max-w-4xl grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
         {/* Visual Hero Plate */}
         <div className="lg:col-span-5 stone-panel p-6 flex flex-col justify-between overflow-hidden min-h-[260px]">
@@ -75,7 +73,7 @@ export function LoginGate({ onSuccess }: Props) {
               Cakrawala: Pawang Lorong
             </h1>
             <p className="text-sm text-[#9CA397]">
-              Masuk untuk menyimpan progres raid & rekor Hall of Pawang di cloud, atau langsung turun ke rawa sebagai Tamu.
+              Masuk untuk menyimpan progres raid dan rekor Hall of Pawang di cloud, atau langsung turun ke rawa sebagai Tamu.
             </p>
           </div>
 
@@ -84,10 +82,15 @@ export function LoginGate({ onSuccess }: Props) {
               className="absolute inset-x-4 bottom-0 h-32 rounded-full blur-2xl opacity-35"
               style={{ background: "radial-gradient(circle, #38E5D4 0%, transparent 70%)" }}
             />
-            <img
+            <Image
               src="/assets/characters/raka-combat.png"
               alt="Raka Sang Pawang Lorong dalam kuda-kuda silat"
-              className="relative z-10 h-full w-auto object-contain drop-shadow-[0_14px_24px_rgba(0,0,0,0.85)]"
+              width={492}
+              height={640}
+              loading="eager"
+              fetchPriority="high"
+              sizes="(max-width: 1024px) 220px, 260px"
+              className="relative z-10 h-full w-auto object-contain animate-float-slow drop-shadow-[0_14px_24px_rgba(0,0,0,0.85)]"
             />
           </div>
         </div>
@@ -95,14 +98,14 @@ export function LoginGate({ onSuccess }: Props) {
         {/* Auth Form Panel */}
         <div className="lg:col-span-7 stone-panel p-6 sm:p-8 flex flex-col justify-between space-y-6">
           <div className="space-y-5">
-            <div className="flex border-b border-[#EAE6DC]/15 gap-4">
+            <div className="flex border-b border-[#EAE6DC]/15 gap-3">
               <button
                 type="button"
                 onClick={() => {
                   setTab("login");
                   setError(null);
                 }}
-                className={`pb-3 text-sm font-semibold transition-colors min-h-[44px] border-b-2 ${
+                className={`nav-draw pb-3 px-2 text-sm font-semibold transition-transform hover:-translate-y-0.5 min-h-[44px] border-b-2 ${
                   tab === "login"
                     ? "border-[#38E5D4] text-[#38E5D4]"
                     : "border-transparent text-[#9CA397] hover:text-[#EAE6DC]"
@@ -116,7 +119,7 @@ export function LoginGate({ onSuccess }: Props) {
                   setTab("register");
                   setError(null);
                 }}
-                className={`pb-3 text-sm font-semibold transition-colors min-h-[44px] border-b-2 ${
+                className={`nav-draw pb-3 px-2 text-sm font-semibold transition-transform hover:-translate-y-0.5 min-h-[44px] border-b-2 ${
                   tab === "register"
                     ? "border-[#38E5D4] text-[#38E5D4]"
                     : "border-transparent text-[#9CA397] hover:text-[#EAE6DC]"
@@ -171,7 +174,7 @@ export function LoginGate({ onSuccess }: Props) {
               </div>
 
               <div className="space-y-1.5">
-                <div className="flex items-center justify-between">
+                <div className="flex items-center justify-between gap-2">
                   <label htmlFor="pawang-password" className="block text-xs uppercase tracking-wider text-[#9CA397]">
                     Kata Sandi
                   </label>
@@ -179,7 +182,7 @@ export function LoginGate({ onSuccess }: Props) {
                     <button
                       type="button"
                       onClick={() => setShowForgot((v) => !v)}
-                      className="text-xs text-[#38E5D4] hover:underline"
+                      className="btn-stone text-xs px-2.5 py-1 min-h-[30px] text-[#38E5D4] border-[#38E5D4]/30"
                     >
                       Lupa Sandi?
                     </button>
@@ -199,9 +202,9 @@ export function LoginGate({ onSuccess }: Props) {
                   <button
                     type="button"
                     onClick={() => setShowPass((v) => !v)}
-                    className="absolute right-2 px-2.5 py-1 text-xs text-[#9CA397] hover:text-[#EAE6DC] min-h-[34px]"
+                    className="btn-stone absolute right-1.5 px-2.5 py-1 text-xs min-h-[32px]"
                   >
-                    {showPass ? "Sembunyi" : "Lihat"}
+                    {showPass ? "Tutup" : "Lihat"}
                   </button>
                 </div>
               </div>
@@ -240,6 +243,28 @@ export function LoginGate({ onSuccess }: Props) {
               <span className="font-mono-tab text-xs text-[#D89B48]">INSTAN</span>
             </button>
           </div>
+        </div>
+      </div>
+
+      {/* Substantive Lore & Feature Synopsis (SSR Readable + Usability Context) */}
+      <div className="w-full max-w-4xl grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+        <div className="p-4 border border-[#EAE6DC]/12 bg-[#131816]/85 space-y-1">
+          <h2 className="font-display text-sm text-[#38E5D4]">Geger Pratala</h2>
+          <p className="text-[#9CA397]">
+            Retakan dimensi memuntahkan kabut korosi dari rawa menuju reruntuhan Candi Karangasem.
+          </p>
+        </div>
+        <div className="p-4 border border-[#EAE6DC]/12 bg-[#131816]/85 space-y-1">
+          <h2 className="font-display text-sm text-[#D89B48]">Keseimbangan Waskita</h2>
+          <p className="text-[#9CA397]">
+            Kelola ketahanan batin terpisah dari HP fisik. Gunakan Tapa Brata atau risiko Buka Lorong.
+          </p>
+        </div>
+        <div className="p-4 border border-[#EAE6DC]/12 bg-[#131816]/85 space-y-1">
+          <h2 className="font-display text-sm text-[#EAE6DC]">Solo Raid Taktis</h2>
+          <p className="text-[#9CA397]">
+            Tempa keris bersama Ki Wira, susuri 7 node peta, dan hadapi Ratu Ambar Sari di Telaga Mustika.
+          </p>
         </div>
       </div>
     </section>

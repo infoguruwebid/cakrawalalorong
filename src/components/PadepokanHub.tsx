@@ -76,7 +76,7 @@ export function PadepokanHub({ save, onUpdateSave, onDepartRaid, onOpenPause }: 
   };
 
   return (
-    <section id="main" className="relative z-10 min-h-dvh max-w-7xl mx-auto px-4 py-5 sm:px-8 sm:py-8 space-y-6">
+    <section className="relative z-10 min-h-dvh max-w-7xl mx-auto px-4 py-5 sm:px-8 sm:py-8 space-y-6">
       {/* Header */}
       <header className="flex flex-wrap items-center justify-between gap-4 border-b border-[#EAE6DC]/14 pb-4">
         <div>

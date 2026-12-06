@@ -95,7 +95,6 @@ export function CombatArena({
 
   return (
     <section
-      id="main"
       className={`relative z-10 min-h-dvh max-w-7xl mx-auto px-3 py-4 sm:px-6 sm:py-6 flex flex-col justify-between gap-4 ${
         shakeClass ? "translate-x-1 -translate-y-0.5 transition-transform duration-75" : ""
       }`}

@@ -46,7 +46,7 @@ export function MainMenu({
   const latestNode = latestSlot ? MAP_NODES.find((n) => n.id === latestSlot.currentNodeId) : null;
 
   return (
-    <section id="main" className="relative z-10 min-h-dvh flex flex-col justify-between px-4 py-6 sm:px-8 sm:py-10 max-w-7xl mx-auto">
+    <section className="relative z-10 min-h-dvh flex flex-col justify-between px-4 py-6 sm:px-8 sm:py-10 max-w-7xl mx-auto">
       {/* Top Bar */}
       <header className="flex flex-wrap items-center justify-between gap-4 border-b border-[#EAE6DC]/14 pb-4">
         <div className="flex items-center gap-3">
@@ -86,7 +86,7 @@ export function MainMenu({
         <div className="lg:col-span-7 space-y-7">
           <div className="space-y-3">
             <p className="font-mono-tab text-xs uppercase tracking-[0.22em] text-[#D89B48]">
-              Chapter 1 — Ambang Candi Karangasem
+              Chapter 1: Ambang Candi Karangasem
             </p>
             <h1 className="font-display text-4xl sm:text-6xl lg:text-7xl tracking-tight text-[#EAE6DC] leading-[0.94]">
               CAKRAWALA:

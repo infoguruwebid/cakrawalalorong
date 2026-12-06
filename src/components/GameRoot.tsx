@@ -25,7 +25,8 @@ const GUEST_SAVES_KEY = "cakrawala_guest_saves_v1";
 const GUEST_SETTINGS_KEY = "cakrawala_guest_settings_v1";
 
 export function GameRoot({ initialPlayer, initialSettings }: { initialPlayer: PlayerProfile | null; initialSettings: PlayerSettings }) {
-  const [phase, setPhase] = useState<ScreenPhase>("splash");
+  const [showSplash, setShowSplash] = useState(true);
+  const [phase, setPhase] = useState<Exclude<ScreenPhase, "splash">>(initialPlayer ? "menu" : "login");
   const [player, setPlayer] = useState<PlayerProfile | null>(initialPlayer);
   const [settings, setSettings] = useState<PlayerSettings>(initialSettings);
   const [slots, setSlots] = useState<SaveState[]>([]);
@@ -99,7 +100,7 @@ export function GameRoot({ initialPlayer, initialSettings }: { initialPlayer: Pl
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [phase]);
 
-  const transitionTo = (nextPhase: ScreenPhase) => {
+  const transitionTo = (nextPhase: Exclude<ScreenPhase, "splash">) => {
     const reduced = typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const curtain = curtainRef.current;
     if (reduced || !curtain) {
@@ -337,8 +338,8 @@ export function GameRoot({ initialPlayer, initialSettings }: { initialPlayer: Pl
         className="fixed inset-0 z-[60] pointer-events-none bg-[#060807] invisible"
       />
 
-      {phase === "splash" && (
-        <SplashScreen onComplete={() => setPhase(player ? "menu" : "login")} />
+      {showSplash && (
+        <SplashScreen onComplete={() => setShowSplash(false)} />
       )}
 
       {phase === "login" && <LoginGate onSuccess={handleLoginSuccess} />}

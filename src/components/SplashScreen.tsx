@@ -16,7 +16,7 @@ export function SplashScreen({ onComplete }: Props) {
       return () => clearTimeout(id);
     }
     const start = performance.now();
-    const duration = 2200;
+    const duration = 1200;
     let raf = 0;
 
     const tick = (now: number) => {
@@ -34,6 +34,7 @@ export function SplashScreen({ onComplete }: Props) {
 
   return (
     <div
+      id="loader"
       className="fixed inset-0 z-50 flex flex-col items-center justify-center bg-[#060807] px-6 text-center cursor-pointer select-none"
       onClick={onComplete}
       role="status"
@@ -46,14 +47,14 @@ export function SplashScreen({ onComplete }: Props) {
 
         <div className="space-y-3">
           <p className="font-mono-tab text-xs uppercase tracking-[0.28em] text-[#9CA397]">
-            Chapter 1 — Ambang Candi Karangasem
+            Chapter 1: Ambang Candi Karangasem
           </p>
-          <h1 className="font-display text-4xl sm:text-6xl tracking-tight text-[#EAE6DC] leading-[0.95]">
+          <p className="font-display text-4xl sm:text-6xl tracking-tight text-[#EAE6DC] leading-[0.95]">
             CAKRAWALA
             <span className="block text-xl sm:text-2xl text-[#38E5D4] tracking-[0.14em] mt-2">
               PAWANG LORONG
             </span>
-          </h1>
+          </p>
           <p className="text-sm text-[#9CA397] max-w-md mx-auto">
             Fenomena Geger Pratala telah membuka retakan rawa. Jaga kejernihan Waskita Anda.
           </p>
