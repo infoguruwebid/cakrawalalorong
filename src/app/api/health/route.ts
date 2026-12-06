@@ -1,0 +1,17 @@
+import { NextResponse } from "next/server";
+import { sql } from "drizzle-orm";
+import { db } from "@/db";
+
+export const dynamic = "force-dynamic";
+
+export async function GET() {
+  try {
+    await db.execute(sql`SELECT 1`);
+    return NextResponse.json({ ok: true, region: "aws-ap-southeast-1", status: "connected" });
+  } catch (err) {
+    return NextResponse.json(
+      { ok: false, error: err instanceof Error ? err.message : "Database unreachable" },
+      { status: 500 }
+    );
+  }
+}
